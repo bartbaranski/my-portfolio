@@ -9,6 +9,10 @@ function Experience() {
         <p className='title-exp'>Associate Analyst I</p>
         <p className='workplace-name-exp'>AML RightSource, Kraków, Poland</p>
         <p className='date-edu'>09.2026 - Present</p>
+        <ul>
+          <li>Conduct KYC reviews and analyse customer information for AML due diligence.</li>
+          <li>Investigate and resolve AML alerts under US, German and EU regulations.</li>
+        </ul>
       </div>
 
       <div className='position-exp'>

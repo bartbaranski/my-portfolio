@@ -12,7 +12,7 @@ function Navbar() {
           <span className="brand-mark" aria-hidden="true">BB</span>
           <div className="brand-copy">
             <h1>Bartłomiej Barański</h1>
-            <span>Data · Technology · Law</span>
+            <span>AML analyst · Kraków</span>
           </div>
         </div>
         <div className="navbar-icons">

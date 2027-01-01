@@ -7,8 +7,6 @@
   align-items: center;
   padding: 24px;
   background: rgba(8, 15, 30, 0.78);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.25s ease, visibility 0.25s ease;
@@ -25,10 +23,9 @@
   color: var(--text);
   background: #fff;
   border: 1px solid rgba(255, 255, 255, 0.7);
-  border-radius: 26px;
+  border-radius: 8px;
   box-shadow: 0 34px 90px rgba(0, 0, 0, 0.32);
   outline: none;
-  animation: modal-in 0.3s ease both;
 }
 
 @keyframes modal-in {
@@ -54,7 +51,7 @@
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.modal-close:hover { background: #dc2626; transform: rotate(4deg); }
+.modal-close:hover { background: var(--accent); }
 
 .modal-image-container {
   position: relative;
@@ -68,7 +65,7 @@
   width: 100%;
   max-height: 500px;
   display: block;
-  object-fit: cover;
+  object-fit: contain;
   opacity: 0;
   transition: opacity 0.35s ease;
 }
@@ -94,7 +91,7 @@
 
 .modal-nav.left { left: 16px; }
 .modal-nav.right { right: 16px; }
-.modal-nav:hover { background: #fff; transform: translateY(-50%) scale(1.06); }
+.modal-nav:hover { background: #fff; }
 
 .modal-image-indicator {
   margin-top: 8px;
@@ -140,7 +137,7 @@
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.github-link a:hover { color: #fff; background: var(--accent); transform: translateY(-2px); }
+.github-link a:hover { color: #fff; background: var(--accent); }
 
 @media (max-width: 600px) {
   .modal-overlay { padding: 10px; }

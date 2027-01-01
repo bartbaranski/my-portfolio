@@ -1,53 +1,38 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
-
-
-function Home() {
+export default function Home() {
   return (
     <div className="page-content home-page">
-        <h2>About me</h2>
-
-        <p>
-            I am an <span className='special'>Associate Analyst I</span> at AML RightSource and a <span className='special'>Master's student in Law</span> at Jagiellonian University in Kraków.
-            My interests connect <span className='special'>law</span>, <span className='special'>Anti-Money Laundering (AML)</span>, and <span className='special'>modern technologies</span> with a strong foundation in <span className='special'>Machine Learning</span> and <span className='special'>Data Science</span>.
-            I have published research in <span className='special'>feature selection</span> and attribute weighting applied to stylometry, and I use <span className='special'>Python</span> to develop reliable, data-driven solutions.
-        </p>
-
-        <div className='keen-on-home'>
-          <h2>Keen on</h2>
-
-          <ul>
-            <li>Python</li>
-            <li>PyTorch</li>
-            <li>SQL</li>
-            <li>PL/SQL</li>
-            <li>R</li>
-            <li>JavaScript</li>
-            <li>React</li>
-          </ul>
-
-
-
-    
+      <h2>About me</h2>
+      <p className="profile-lead">AML analyst with a background in computer science.</p>
+      <div className="profile-columns">
+        <div>
+          <p>I work as an Associate Analyst I at AML RightSource in Kraków. My work includes KYC reviews, customer due diligence and investigating AML alerts.</p>
+          <p>I study for a master's degree in law at Jagiellonian University. I am interested in how legal requirements are applied in financial crime prevention, and where technology can support that work.</p>
+          <p>Before moving into AML, I worked on AI output evaluation at Keywords Studios and Python backup automation during an internship. My computer science research covers feature selection and attribute weighting in stylometry.</p>
+          <Link className="text-link" to="/experience">Read my experience →</Link>
         </div>
-
-        <div className='course-home'>
-          <h2>Currently enrolled course</h2>
-
-
-          
-          <p className='title-home'>Machine Learning Specialization</p>
-          <p className='institute-home'>STANFORD UNIVERSITY, DEEPLEARNING.AI</p>
-          
-        </div>
-
-
-        
-
-
+        <aside className="profile-note">
+          <h3>Research</h3>
+          <p>Hierarchical Approach to Attribute Weighting</p>
+          <p className="note-meta">Beata Zielosko, Urszula Stańczyk &amp; Bartłomiej Barański · 2025</p>
+          <p>I worked on implementing the ranking method, running experiments and visualising the results.</p>
+          <Link className="text-link" to="/publications">Publications &amp; posters →</Link>
+        </aside>
+      </div>
+      <div className="home-details">
+        <section>
+          <h3>Technical background</h3>
+          <p>Python, SQL, PL/SQL and R. Project work with PyTorch, PostgreSQL, JavaScript and React.</p>
+          <Link className="text-link" to="/projects">Browse projects →</Link>
+        </section>
+        <section>
+          <h3>Continuing education</h3>
+          <p>Machine Learning Specialization</p>
+          <p className="note-meta">Stanford University &amp; DeepLearning.AI</p>
+        </section>
+      </div>
     </div>
-      
   );
 }
-
-export default Home;
